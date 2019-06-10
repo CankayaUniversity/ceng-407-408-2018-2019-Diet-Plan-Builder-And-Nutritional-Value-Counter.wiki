@@ -149,6 +149,8 @@ Waterfall Model is very simple and easy to handle according to other development
 
 ***Diagram:***
 
+![](https://user-images.githubusercontent.com/33529527/59230874-99781200-8be7-11e9-9692-81f3010a76fa.png)
+
 **Figure 2 Profile Management Use Case**
 
 ***Brief Description:***
