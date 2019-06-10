@@ -10,7 +10,7 @@
 
  The purpose of this document is describing the application which is called Diet Plan Builder and Calorie Counter. Purpose of this application is to make a diet program with calculating calories of foods for people that wants to eat healthy. This document includes detailed information about requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, the SRS document explains how participants interact with the application. This document explains how concerns of the stakeholders are met.
 
-1.2  Scope of Project
+**1.2  Scope of Project**
 
  Nearly all human beings know that they should eat healthy things but they don’t know how to do it properly. Also, maybe they know what to eat but don’t know how much. In addition to these, generally in hospitals, doctors give diet program that wrote on a paper and sometimes this paper would lose. Applications solve lost diet program but there are not much of them to give solution to other problems. The project has become necessary to develop due to lack of these applications.
 
@@ -18,16 +18,16 @@
 
  There are three actors in the application which are participant, expert and admin. Participant can choose Make a Diet or Nutritional Values tabs in application. Make a Diet section is going to using for making a diet with specifications. Nutritional Values section is for see nutritional values of foods. Another actor is expert. It can change diets. Last actor is admin. Admin have permission that can add or remove experts.
 
-1.3  Glossary
+**1.3  Glossary**
 
 **\
 **
 
-1.4  References
+**1.4  References**
 
  \[1\] Apple vs. Android. 2017. Apple vs. Android-A comparative study 2017. \[ONLINE\] Available at: [*https://android.jlelse.eu/apple-vs-android-a-comparative-study-2017-c5799a0a1683*]. \[Accessed 21 November 2018\]
 
-1.5  Overview of the Document
+**1.5  Overview of the Document**
 
  The second part of the document describes functionalities of the Diet Plan Builder and Calorie Counter. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification chapter.
 
@@ -37,7 +37,7 @@
 
 **2 OVERALLDESCRIPTION**
 
-2.1  Product Perspective
+**2.1  Product Perspective**
 
  Diet Plan Builder and Calorie Counter is an application that has 2 purposes. They are making diet plan and show nutritional values of foods. The project divided into two parts: make a diet mode and nutritional values mode.
 
@@ -83,7 +83,7 @@ Waterfall Model is very simple and easy to handle according to other development
 
 **Figure 1 Structure of Waterfall Model**
 
-2.2  User Characteristic
+**2.2  User Characteristic**
 
 <!-- --
 
@@ -133,7 +133,7 @@ Waterfall Model is very simple and easy to handle according to other development
 
  There are no external communications interface requirements.
 
-3.2  Functional Requirements
+**3.2  Functional Requirements**
 
  **3.2.1. Profile Management Use Case**
 
@@ -241,7 +241,7 @@ Program should run smoothly and stable in the device, the minimum system require
 
 3.  Also an Internet Connection is needed
 
- 3.4 Software System attributes
+**3.4 Software System attributes**
 
  **3.4.1. Portability**
 
@@ -263,7 +263,7 @@ Program should be able to handle the situation if user changes his/her mind and 
 
 Program will already process a huge dataset in seconds. There is an overloading situation cannot be come up.
 
- 3.5 Safety Requirement
+**3.5 Safety Requirement**
 
 Program provides an expert approval system to confirm the created diet plan. It saves users from the health problems that can be emerging from using an incompatible diet plan.
 
