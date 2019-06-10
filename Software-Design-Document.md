@@ -113,7 +113,7 @@ When program starts “Start Screen” will display. In start screen user can ch
 
 
 
-## 2.2 Architecture Design of Application
+**2.2 Architecture Design of Application**
 
 
 **2.2.1 Login System**
