@@ -4,7 +4,7 @@
 
  Figure 1 Structure of Waterfall
 
-**1 INTRODUCTION**
+**1. INTRODUCTION**
 
 **1.1  Purpose**
 
