@@ -115,7 +115,7 @@ Waterfall Model is very simple and easy to handle according to other development
 
 **3. REQUIREMENTS SPECIFICATION**
 
-    3.1  External Interface Requirements
+3.1  External Interface Requirements
 
 
 
