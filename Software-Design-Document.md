@@ -323,35 +323,46 @@ Table 3 Test Cases
 
 TC ID	Priority	Scenario Description
 GUI.LOG_BTN.01	L	Enter a valid Expert name
+
 GUI.LOG_BTN.02	L	Enter a valid Username
+
 GUI.LOG_BTN.03	L	Enter a valid Password
+
 GUI.LOG_BTN.04	L	Enter an invalid Expert name
+
 GUI.LOG_BTN.05	L	Enter an invalid Username
+
 GUI.LOG_BTN.06	L	Enter an invalid password
+
 
 Table 4 Test Cases
 
 TC ID	Priority	Scenario Description
+
 GUI.CI_BTN.01	L	Select company information button. After selecting, application will be showed programmers of application info
 
 Table 5 Test Cases
 
 TC ID	Priority	Scenario Description
+
 GUI.DLG_BTN.01	L	Select Diyet Listesine Gitmek İçin Tıklayın button. After selecting, meal list will be showed. 
 
 Table 6 Test Cases
 
 TC ID	Priority	Scenario Description
+
 GUI.ML_BTN.01	H	Select any of meal button. After selecting, a list of foods will be showed.
 
 Table 7 Test Cases
 
 TC ID	Priority	Scenario Description
+
 GUI.ONA_BTN.01	H	Select Onayla button. After selecting diet list of user will be accepted by expert.
 
 Table 8 Test Cases
 
 TC ID	Priority	Scenario Description
+
 GUI.RED_BTN.01	H	Select Reddet button. After selecting diet list of user will be denied by expert.
 
 **6.5.	Detailed Test Cases**
@@ -359,12 +370,19 @@ GUI.RED_BTN.01	H	Select Reddet button. After selecting diet list of user will be
 6.5.1.	GUI.SU_BTN.01
 
 Table 9 GUI.SU_BTN.01
+
 TC_ID	GUI.SU_BTN.01
+
 Purpose	Register the system correctly.
+
 Priority	L
+
 Estimated Time Needed	1 Minutes
+
 Dependency	Application is started
+
 Setup	Application should install on mobile phone
+
 Cleanup	Go back to previous page
 
 **6.6.	GUI.LOG_BTN.01**
@@ -372,24 +390,38 @@ Cleanup	Go back to previous page
 Table 10 GUI.LOG_BTN.01
 
 TC_ID	GUI.LOG_BTN.01
+
 Purpose	Login the system with username and password or expert username and password
+
 Priority	L
+
 Estimated Time Needed	1 Minutes
+
 Dependency	Selecting “Login” button which occurs in main menu.
+
 Setup	An expert user or an user should be created
+
 Cleanup	Go to previous page
+
 
 **6.7.	GUI.CI_BTN.01	**
 
 Table 11 GUI.CI_BTN.01	
 
 TC_ID	GUI.CI_BTN.01
+
 Purpose	See programmers of application
+
 Priority	L
+
 Estimated Time Needed	1 Minutes
+
 Dependency	Selecting “Company Information” button which occurs in main menu.
+
 Setup	Company information must be filled by programmer
+
 Cleanup	Go to previous page
+
 
 
 **6.8.	GUI.DLG_BTN.01**
@@ -397,11 +429,17 @@ Cleanup	Go to previous page
 Table 12 GUI.DLG_BTN.01
 
 TC_ID	GUI.DLG_BTN.01
+
 Purpose	See meals 
+
 Priority	L
+
 Estimated Time Needed	1 Minutes
+
 Dependency	Selecting “Diyet Listesine Gitmek İçin Tıklayın” button which occurs in main menu.
+
 Setup	Meals of day should be listed.
+
 Cleanup	Go to previous page
 
 	
@@ -410,12 +448,18 @@ Cleanup	Go to previous page
 Table 13 GUI.ML_BTN.01
 
 TC_ID	GUI.ML_BTN.01
+
 Purpose	See foods that will be eaten by users
+
 Priority	H
+
 Estimated Time Needed	1 Minutes
+
 Dependency	Selecting any “Meal Button” button which occurs in main menu.
+
 Setup	Meals of day should be listed.
-Cleanup	Go to previous page
+
+Cleanup	Go to previous pa
 
 
 **6.10.	GUI.ONA_BTN.01**
@@ -423,22 +467,37 @@ Cleanup	Go to previous page
 Table 14 GUI.ONA_BTN.01
 
 TC_ID	GUI.ONA_BTN.01
+
 Purpose	Confirmation of diet list created by users
+
 Priority	H
+
 Estimated Time Needed	1 Minutes
+
 Dependency	Expert should decide that diet list is good for users
+
 Setup	-
+
 Cleanup	Go to previous page
 
 **6.11.	GUI.RED_BTN.01**
+
 Table 15 GUI.RED_BTN.01
+
 TC_ID	GUI.RED_BTN.01
+
 Purpose	Rejection of diet list created by users
+
 Priority	H
+
 Estimated Time Needed	1 Minutes
+
 Dependency	Expert should decide that diet list is bad for users
+
 Setup	-
+
 Cleanup	Create another diet list.
+
 
 **7.	Test Results**
 
@@ -447,16 +506,27 @@ Cleanup	Create another diet list.
 Table 16 Individual Test Results
 
 TC ID	Priority	Date Run	Run By	Result	Explanation
+
 GUI.LOG_BTN.01	L	15.05.2019	BURAK ALIM	Pass	Expert login
+
 GUI.SU_BTN.01	L	15.05.2019	BERKE EREN	Pass	User sign up
+
 GUI.LOG_BTN.01	L	15.05.2019	BERKE EREN	Pass	User login
+
 GUI.DLG_BTN.01	L	15.05.2019	BERKE EREN	Pass	User sees meal list
+
 GUI.ML_BTN.01	H	15.05.2019	BERKE EREN	Pass	User chooses food for diet list
+
 GUI.RED_BTN.01	H	15.05.2019	BURAK ALIM	Pass	Expert denied diet list
+
 GUI.DLG_BTN.01	L	15.05.2019	BURAK ALIM	Pass	User sees meal list 
+
 GUI.ML_BTN.01	H	15.05.2019	BURAK ALIM	Pass	User chooses food for diet list
+
 GUI.ONA_BTN.01	H	15.05.2019	BURAK ALIM	Pass	Expert accepts diet list
+
 GUI.CI_BTN.01	L	15.05.2019	FURKAN ELBASAN	Failed	Programmer does not add company information.
+
 GUI.CI_BTN.01	L	15.05.2019	FURKAN ELBASAN	Pass	User sees programmers of application
 
 
@@ -465,8 +535,11 @@ GUI.CI_BTN.01	L	15.05.2019	FURKAN ELBASAN	Pass	User sees programmers of applicat
 Table 17 Test Results
 
 Priority	Number of TCs	Executed	Passed
+
 H	4	4	4
+
 L	7	7	6
+
 Total	11	11	10
 
 
