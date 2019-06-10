@@ -38,9 +38,9 @@ Obesity is one of the biggest causes of diseases in the world. The World Health 
 
 \[2\] [*http://www.reference.md/files/D009/mD009753.html*]
 
-\[3\]*https://academic.oup.com/tbm/article-abstract/1/4/523/4562922*
+\[3\] [*https://academic.oup.com/tbm/article-abstract/1/4/523/4562922*]
 
-\[4\][*https://www.kaggle.com/chandrabhatt/calorie-analysis-based-on-type/data*]
+\[4\] [*https://www.kaggle.com/chandrabhatt/calorie-analysis-based-on-type/data*]
 
 \[5\] [*https://www.kaggle.com/imarvind/calorie-intake-regression-model/data*]
 
