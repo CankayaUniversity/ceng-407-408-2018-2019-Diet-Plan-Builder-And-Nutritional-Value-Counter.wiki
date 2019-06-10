@@ -4,17 +4,18 @@ List of Figures
 Figure 1 Structure of Waterfall
 Figure 2 Class Diagram
 Figure 3 Project Component of Diet Plan Builder 
-1.	INTRODUCTION
 
-1.1	Purpose
+# 1.	INTRODUCTION
 
-The purpose of this Software Design Documentis describing the application which is called Diet Plan Builder and Calorie Counter.
+**1.1	Purpose**
+
+The purpose of this Software Design Documents describing the application which is called Diet Plan Builder and Calorie Counter.
 
 The target audience is people that want to eat healthy or want to know nutritional values of foods that they eat.
 
-Diet Plan Builder and Calorie Counter aims to design “Making Diet Program with Calories of foods”asastandaloneapplication. To reach more people we chose android operating systems instead of IPhone operating system [1]. This operating system allows the participants to interact with application more easily. These interactions occurs by choosing making a diet planner in application or see nutritional values of foods using their fingers Apartfromplanning diet and seeing nutritional values of foods, this application also includes an expert page so doctors check the diet and make sure it is healthy. This project creates opportunities such as frequent repeating, easier access, efficient cost,etc.
+Diet Plan Builder and Calorie Counter aims to design “Making Diet Program with Calories of foods”as a standalone application. To reach more people we chose android operating systems instead of iPhone operating system [1]. This operating system allows the participants to interact with application more easily. These interactions occurs by choosing making a diet planner in application or see nutritional values of foods using their fingers Apart from planning diet and seeing nutritional values of foods, this application also includes an expert page so doctors check the diet and make sure it is healthy. This project creates opportunities such as frequent repeating, easier access, efficient cost,etc.
 
-Android is used to extend approachability of this project. Android is operating system that used in smart phones so it includes managing touchscreen. 
+Android is used to extend approach ability of this project. Android is operating system that used in smart phones so it includes managing touchscreen. 
 
 In order to provide a better comprehension, this SDD includes various diagrams such as UML diagram of the project, activity diagram and block diagram.
 
@@ -37,7 +38,7 @@ In order to provide a better comprehension, this SDD includes various diagrams s
 
 
 
-1.2	Scope ofProject
+**1.2	Scope of Project**
 
 This document contains a complete description of the design of Diet Plan Builder and Calorie Counter.
 
@@ -46,7 +47,8 @@ Eclipse Software Development Kit (SDK) is open-source software that means is fre
 Scripting part of the project is occurred using Java scripts. Java is a general-purpose computer-programming language that is concurrent, class-based and object oriented. [3] The reason to choose this language is all members of our group have knowledge of Java or want to have knowledge about it and Java is one of the most important programming language that can be used in Android Studio.
 
 There are three actors in the application which are participant, expert and admin. Participant can choose Make a Diet or Nutritional Values tabs in application. Make a Diet section is going to using for making a diet with specifications. Nutritional Values section is for see nutritional values of foods. Another actor is expert. It can change diets. Last actor is admin. Admin have permission that can add or remove experts. 
-1.3	Glossary
+
+**1.3	Glossary**
 
 
 
@@ -59,21 +61,21 @@ Android	Operating system that generally used for mobile phones.[1]
 
 
 
-1.4	Overview of the Document
+**1.4	Overview of the Document**
 
-	The remaining chapters and their contents are listed below. 
+The remaining chapters and their contents are listed below. 
 
-Section 2 is the Architectural Design which describes the project development phase. Also it contains class diagram of the system and architecture design of the simulation which describes actors, exceptions, basic sequences, priorities, pre-conditions and post conditions. Additionally, this section includes activity diagram of scenario generator. 
+Section 2 is the Architectural Design which describes the project development phase. Also it contains class diagram of the system and architecture design of the simulation which describes actors, exceptions, basic sequences, priorities, preconditions and post conditions. Additionally, this section includes activity diagram of scenario generator. 
 
 Section 3 is Use Case Realization. In this section, a block diagram of the system, which is designed according to use cases in SRS document, is displayed and explained.
 
-1.5	Motivation
+**1.5	Motivation**
 
 We are a group of senior students in computer engineering department. As a group, we are interested in android applications. We aimed to combine the fields of education and android technologies in this project. We have chosen Android Studio and for scripting we choose Java because they fit perfectly. We choose android environment which is most popular operating system for smartphones.
 
-2.	ARCHITECTURE DESIGN
+# 2.	ARCHITECTURE DESIGN
 
-2.1. Program Design Approach
+**2.1. Program Design Approach**
 
 There are 12 development models;
 	
@@ -95,7 +97,7 @@ Spiral Model                                                                    
 Figure 1 Structure of Waterfall Model
 
 
-2.1.1 Class Diagram
+**2.1.1 Class Diagram**
 
  
 Figure 2 Class Diagram
@@ -106,17 +108,18 @@ When program starts “Start Screen” will display. In start screen user can ch
 
 
 
-2.2 Architecture Design of Application
+## 2.2 Architecture Design of Application
 
 
-2.2.1 Login System
+**2.2.1 Login System**
 
 Summary: This system is used by user, guest and admin. User can login and create diet plan and can edit it, also can reach from any device. Guest, also can create diet plan and can edit it but cannot reach from another devices. Expert can confirm or reject the diet plan of users.
 
 Actor: User, Guest, Expert
 
 Precondition: User and expert should create an account from sign up section.
-2.2.2 Diet Plan Builder
+
+**2.2.2 Diet Plan Builder**
 
 Summary: Diet plan builder is used by user and guest. Information of user is store in local and in database in servers. But guest’s information is store only in the device.
 
@@ -124,7 +127,7 @@ Actor: User, Guest
 
 Precondition: User and guest must be logged in.
 
-2.2.3 Validation System
+**2.2.3 Validation System**
 
 Summary: Validation System is used by expert. Expert can confirm or reject the diet plans that created by users.
 
@@ -137,7 +140,7 @@ Precondition: Expert must be logged in.
 
 
 
-2.2.4 Choose Language
+**2.2.4 Choose Language**
 
 Summary: Choose language is used by user, guest and expert. Language of the program can changeable by user, guest and expert.
 
@@ -147,73 +150,82 @@ Precondition: User and guest must be logged in.
 
 
 
-3.	USE CASE REALIZATIONS
+# 3.	USE CASE REALIZATIONS
 
 Diet Plan Builder and Nutritional Value Counter
  
 Figure 3 Project Component of Diet Plan Builder
 
 
-3.1	Brief Description of Figure 3
+**3.1	Brief Description of Figure 3**
 
         Components of the Diet Plan Builder Project are shown in the Figure 3. All designed systems of the simulation are displayed in the block diagram in the figure. There are three main components of the system which have their own sub-systems.
 
-3.1.1 Sound Design
+**3.1.1 Sound Design**
 
 Sound design module is responsible for all audios which are used in simulation in order to increase the warning of the simulation especially for diet mode. This system includes Reminders Sound, Success Sound.
 
-3.1.2 Gui Design
+**3.1.2 Gui Design**
 
 GUI design is responsible for interaction between the users and the system. There are five sub-systems in this design which are Main Menu, Profile, Calorie Goal, Reminders and My Plate. Main Menu is a start page, participant can register, login and log out from the system. There are two ways the reach profile. First of all, when you sign in profile page shows up and you can change the values for diet plan. Second way is that after created your diet you can tap the symbol of profile after that tap the edit profile. Calorie goal is a section that you decide how much calorie you want to take in a day. Reminders section is to remind times of nutrition with notification. My plate section is of how much calorie that we have for rest of the day.
-3.1.3 Database Design
+
+**3.1.3 Database Design**
 
 Database design section is to store datasets for our application. 
-4.	References
+
+# 4.	References
+
 [1] Apple vs. Android. 2017. Apple vs. Android-A comparative study 2017. [ONLINE] Available at: https://android.jlelse.eu/apple-vs-android-a-comparative-study-2017-c5799a0a1683. [Accessed 21 November 2018]
 
 [2] Eclipse (Software). [ONLINE] Available at: http://www.wikizeroo.net/index.php?q=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvRWNsaXBzZV8oc29mdHdhcmUp. [Accessed 13 December 2018]
 
 [3] Java (programming language). [ONLINE] Available at: http://www.wikizeroo.net/index.php?q=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvSmF2YV8ocHJvZ3JhbW1pbmdfbGFuZ3VhZ2Up. [Accessed 13 December 2018]
 
-5.	HELP SYSTEM DESIGN
+# 5.	HELP SYSTEM DESIGN
 
-5.1	The Start Menu
+**5.1	The Start Menu**
 
 1) Execute Cankaya Diet
 2) Sign Up, Login, Company Info selections are available (figure …)
 
-5.2	User Login Menu
+**5.2	User Login Menu**
 
 1)	Diyet Listesine Gitmek İçin Tıklayın selection is available
 
-5.3	Meal Menu
+**5.3	Meal Menu**
 
 1)Select Diyet Listesine Gitmek İçin Tıklayın button from User Login Menu
-5.4	Diyet Listesine Gitmek Için Tıklayın Menu
+
+**5.4	Diyet Listesine Gitmek Için Tıklayın Menu**
 
 1)	Sabah Kahvaltısı, Ara öğün, Öğle Yemeği, Ara öğün, Akşam Yemeği, Expert SEç selections are available.
-5.5	Foods Menu
+
+**5.5	Foods Menu**
 
 1)Foods that are added to database selections are available
-5.6	Choose an Expert Menu
+
+**5.6	Choose an Expert Menu**
 
 1)Expert that are added to database selections are available
-5.7	Sign Up Page
+
+**5.7	Sign Up Page**
 
 1) Select Sign up button from Start Menu 
 2) Username, Password, E-mail sections are available to filled by user
-5.8	Login Page
+
+**5.8	Login Page**
 
 1)	Select Login button from Start Menu 
 2)	Username, Password sections are available
-5.9	Company Information Page
+
+**5.9	Company Information Page**
 
 1)	Select Company Info button from Start Menu 
 
 
-6.	Test Plan
+# 6.	Test Plan
 
-6.1.	Introduction
+**6.1.	Introduction**
 6.1.1.	Version Control
 Table 3 Version Control
 Version No	Description of Changes	Date
@@ -237,7 +249,7 @@ SU	Sign Up
 CI	Company Info
 
 
-6.2.	Features to be Tested
+**6.2.	Features to be Tested**
 
 This section lists and gives a brief description of all the major features to be tested.  For each major feature there will be a Test Design Specification added at the end of this document.
 
@@ -252,13 +264,13 @@ This part includes test cases and test plan of User login and expert login. Logi
 
 This part includes test cases and test plan of User Sign up. In this section, user shall fill usernae, password and e-mail.
 
-6.3.	Exit Criteria 
+**6.3.	Exit Criteria **
 
 •	100% of the test cases are executed 
 •	91% of the test cases passed 
 •	All High test case passed
 
-6.4.	TEST DESIGN SPECIFICATIONS 
+**6.4.	TEST DESIGN SPECIFICATIONS **
 6.4.1.	Graphical User Interface (GUI) 
 
 6.4.1.1.	Sub features to be tested
@@ -342,7 +354,7 @@ Table 8 Test Cases
 TC ID	Priority	Scenario Description
 GUI.RED_BTN.01	H	Select Reddet button. After selecting diet list of user will be denied by expert.
 
-6.5.	Detailed Test Cases
+**6.5.	Detailed Test Cases**
 
 6.5.1.	GUI.SU_BTN.01
 
@@ -355,7 +367,7 @@ Dependency	Application is started
 Setup	Application should install on mobile phone
 Cleanup	Go back to previous page
 
-6.6.	GUI.LOG_BTN.01
+**6.6.	GUI.LOG_BTN.01**
 
 Table 10 GUI.LOG_BTN.01
 
@@ -367,7 +379,7 @@ Dependency	Selecting “Login” button which occurs in main menu.
 Setup	An expert user or an user should be created
 Cleanup	Go to previous page
 
-6.7.	GUI.CI_BTN.01	
+**6.7.	GUI.CI_BTN.01	**
 
 Table 11 GUI.CI_BTN.01	
 
@@ -380,7 +392,7 @@ Setup	Company information must be filled by programmer
 Cleanup	Go to previous page
 
 
-6.8.	GUI.DLG_BTN.01
+**6.8.	GUI.DLG_BTN.01**
 
 Table 12 GUI.DLG_BTN.01
 
@@ -393,7 +405,7 @@ Setup	Meals of day should be listed.
 Cleanup	Go to previous page
 
 	
-6.9.	GUI.ML_BTN.01
+**6.9.	GUI.ML_BTN.01**
 
 Table 13 GUI.ML_BTN.01
 
@@ -406,7 +418,7 @@ Setup	Meals of day should be listed.
 Cleanup	Go to previous page
 
 
-6.10.	GUI.ONA_BTN.01
+**6.10.	GUI.ONA_BTN.01**
 
 Table 14 GUI.ONA_BTN.01
 
@@ -418,7 +430,7 @@ Dependency	Expert should decide that diet list is good for users
 Setup	-
 Cleanup	Go to previous page
 
-6.11.	GUI.RED_BTN.01
+**6.11.	GUI.RED_BTN.01**
 Table 15 GUI.RED_BTN.01
 TC_ID	GUI.RED_BTN.01
 Purpose	Rejection of diet list created by users
@@ -428,7 +440,7 @@ Dependency	Expert should decide that diet list is bad for users
 Setup	-
 Cleanup	Create another diet list.
 
-7.	Test Results
+**7.	Test Results**
 
 7.1.	Individual test results
 
@@ -462,7 +474,7 @@ Total	11	11	10
 
 This section includes the test results of the project “Diet Plan Builder And Nutritional Value Counter”. The test cases are implemented and 91% of the test cases are completed successfully. Software development activities are completed within the anticipated cost. Current stage of the project is available to use. 
 
-8.	Conclusion
+**8.	Conclusion**
 This document includes wide information about our project that titled as “Diet Plan Builder and Nutritional Value Counter”. We plan to use Android with version above 5. Also, we plan to use Android Studio.
 
 	To develop project, first of all, we have made a lot of research about Android Technology, its usage area and similar projects. We have analyzed the similar projects, and tried to understand what features have made them effective. We have gained a lot of information about Android Technology and how to develop a project that includes Android Technology products. After research part, we have received requirements from a representative of General Staff. Upon these requirements, a SRS document is prepared. After requirements are specified, design of the developing product are prepared and this design is explained in a SDD document. During this period, we have chosen our development methodology, designed the architecture of the product and to present the product to the customer, we have developed a basic prototype of the project.
