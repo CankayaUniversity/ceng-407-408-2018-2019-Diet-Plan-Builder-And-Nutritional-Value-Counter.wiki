@@ -93,14 +93,16 @@ Waterfall Model is very simple and easy to handle according to other development
     3. Saves substantially amount of time
     4. Permits easy testing and analysis
 
- 
-Figure 1 Structure of Waterfall Model
+![](https://user-images.githubusercontent.com/33529527/59230420-1bffd200-8be6-11e9-9712-1138cda45389.jpg)
+
+**Figure 1 Structure of Waterfall Model**
 
 
 **2.1.1 Class Diagram**
 
- 
-Figure 2 Class Diagram
+![](https://user-images.githubusercontent.com/33529527/59232482-3be6c400-8bed-11e9-8141-7ac3c08ee595.jpg)
+
+**Figure 2 Class Diagram**
 
 When program starts “Start Screen” will display. In start screen user can change language by go to “Choose Language” screen, can sign up by go to “Sign Up” screen, can display the company info by go to “Company Info” screen and can log in as user or expert by go to “User Login Screen(If a diet plan was created before, program goes to User UI (if diet plan is already created) screen)” and “Expert Login Screen”, also user or expert can change password if forgot it by go to “Forgot Password”. In Forgot Password screen user can change password by go to “Change Password” screen by entering e-mail. In User UI screen user can create a diet plan by go to “Diet Plan Builder” or edit diet plan(If a diet plan was created before). After the diet plan created or edited program shows diet plan and its nutritional values by go to “Your Diet Plan” screen. In Expert UI screen expert can control diet plans created by users then can confirm or reject them.
 
@@ -153,8 +155,10 @@ Precondition: User and guest must be logged in.
 ## 3.	USE CASE REALIZATIONS
 
 Diet Plan Builder and Nutritional Value Counter
- 
-Figure 3 Project Component of Diet Plan Builder
+
+![](https://user-images.githubusercontent.com/33529527/59232544-8405e680-8bed-11e9-8d09-0115b4e1dcd9.png)
+
+**Figure 3 Project Component of Diet Plan Builder**
 
 
 **3.1	Brief Description of Figure 3**
