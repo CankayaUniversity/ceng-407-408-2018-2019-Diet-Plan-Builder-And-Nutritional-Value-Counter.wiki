@@ -49,5 +49,6 @@ Obesity is one of the biggest causes of diseases in the world. The World Health 
   [*https://en.oxforddictionaries.com/definition/diet*]: https://en.oxforddictionaries.com/definition/diet
   [*http://www.reference.md/files/D009/mD009753.html*]: http://www.reference.md/files/D009/mD009753.html
   [*https://www.kaggle.com/chandrabhatt/calorie-analysis-based-on-type/data*]: https://www.kaggle.com/chandrabhatt/calorie-analysis-based-on-type/data
+  [*https://academic.oup.com/tbm/article-abstract/1/4/523/4562922*]: https://academic.oup.com/tbm/article-abstract/1/4/523/4562922
   [*https://www.kaggle.com/imarvind/calorie-intake-regression-model/data*]: https://www.kaggle.com/imarvind/calorie-intake-regression-model/data
   [*https://www.sciencedirect.com/science/article/pii/S1471015317301484*]: https://www.sciencedirect.com/science/article/pii/S1471015317301484
