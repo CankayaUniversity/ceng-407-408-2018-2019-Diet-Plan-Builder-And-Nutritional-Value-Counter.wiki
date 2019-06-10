@@ -4,7 +4,7 @@
 
  Figure 1 Structure of Waterfall
 
-1.1  **INTRODUCTION**
+**1.1 INTRODUCTION**
 
 **1.  Purpose**
 
@@ -43,7 +43,7 @@
 
  Make a diet mode had 2 segments. One of that is choosing category of food and the other one is choosing foods that participant doesn’t want to eat. Nutritional values mode has no segment. It just lists foods and their nutritional values.
 
-2.1.1  **Development Methodology**
+**2.1.1 Development Methodology**
 
 **There are 12 development models;**
 
@@ -87,7 +87,7 @@ Waterfall Model is very simple and easy to handle according to other development
 
 <!-- --
 
-2.1.1  **Participants**
+**2.1.1 Participants**
 
     1.  Participant must read and understand Turkish language due to simulation language is Turkish.
 
@@ -97,13 +97,13 @@ Waterfall Model is very simple and easy to handle according to other development
 
 1.  
 
-2.1.2  **Admin**
+**2.1.2 Admin**
 
     1.  Admin must read and understand Turkish language due to simulation language is Turkish.
 
     2.  Admin must know how to use a computer.
 
-2.1.3  **Expert**
+**2.1.3 Expert**
 
  2.2.3.1. Expert must be a dietician.
 
@@ -117,19 +117,19 @@ Waterfall Model is very simple and easy to handle according to other development
 
 <!-- --
 
-3.1.1  ***User Interfaces***
+***3.1.1 User Interfaces***
 
  The user interface will be worked on Android.
 
-3.1.2  ***Hardware Interfaces***
+***3.1.2 Hardware Interfaces***
 
  The application needs a mobile phone that has touch screen.
 
-3.1.3  ***Software Interfaces***
+***3.1.3 Software Interfaces***
 
  The application needs Android Studio and MySQL software.
 
-3.1.4  ***Communications Interfaces***
+***3.1.4 Communications Interfaces***
 
  There are no external communications interface requirements.
 
