@@ -271,6 +271,7 @@ This part includes test cases and test plan of User Sign up. In this section, us
 •	All High test case passed
 
 **6.4.	TEST DESIGN SPECIFICATIONS **
+
 6.4.1.	Graphical User Interface (GUI) 
 
 6.4.1.1.	Sub features to be tested
