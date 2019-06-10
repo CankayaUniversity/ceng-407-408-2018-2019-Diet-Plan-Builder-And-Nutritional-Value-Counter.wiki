@@ -1,10 +1,10 @@
 # Literature
 
-**Abstract**
+## Abstract
 
 There is a major disease that affects all of us but specifically our children. This disease is obesity. Experts are trying to tell damage given by it and to make parents be aware of it. Also, in hospitals, dieticians are trying to give best diet for their patients. Of course, they are educated about calories of foods and nutrition values of food but they are only human beings so they cannot remember everything. In this paper, we study some researches about some specific food partition such as proteins also we study a research about nutrition of mushrooms and study nutritional value of some specific source of meat like goat, pig, etc.
 
-**Introduction**
+## Introduction
 
 Most of people are afraid of hearing the word: diet. Because, they think diet restricts them. Actually, they are both right and wrong. According to oxford dictionary \[1\], diet has two meaning. First one is: A special course of food to which a person restricts themselves, either to lose weight or for medical reasons. But the second one is: The kinds of food that a person, animal, or community habitually eats. Doctors are generally say we try to make a habit for you not restrict you. Whatever you think, doctors should give you a list for either decide what should eat and what should not or how much can you eat anything. For second case, they need nutritional values of foods because people have limit for these values and if you cross the limit, it affects your health in bad way. Nutritional value is an indication of the contribution of a food to the nutrient content of the diet \[2\].
 
@@ -28,11 +28,11 @@ This dataset provides nutrition values of products that in McDonald’s menu but
 
 My Fitness Pal is an application that allows people who are using it track and input their daily food intake. In addition, with this application human beings that using this app can set weight and nutrition goals and recommends the amount of calories needed to reach such a goal. \[6\]
 
-**Conclusion**
+## Conclusion
 
 Obesity is one of the biggest causes of diseases in the world. The World Health Organization has done many studies on this subject. It is doing research in all countries. People spend money on health problems. However, many find it difficult to reach healthy data. We will make the data more healthy with the application and record the values of nutrients taken daily with data. Thus, it is easily reached by the application.
 
-**References**
+## References
 
 \[1\] [*https://en.oxforddictionaries.com/definition/diet*]
 
