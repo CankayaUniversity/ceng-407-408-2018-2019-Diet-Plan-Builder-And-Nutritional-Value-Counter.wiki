@@ -4,13 +4,13 @@
 
  Figure 1 Structure of Waterfall
 
-1.  **INTRODUCTION**
+1.1  **INTRODUCTION**
 
     1.  Purpose
 
  The purpose of this document is describing the application which is called Diet Plan Builder and Calorie Counter. Purpose of this application is to make a diet program with calculating calories of foods for people that wants to eat healthy. This document includes detailed information about requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, the SRS document explains how participants interact with the application. This document explains how concerns of the stakeholders are met.
 
-1.  Scope of Project
+1.2  Scope of Project
 
  Nearly all human beings know that they should eat healthy things but they don’t know how to do it properly. Also, maybe they know what to eat but don’t know how much. In addition to these, generally in hospitals, doctors give diet program that wrote on a paper and sometimes this paper would lose. Applications solve lost diet program but there are not much of them to give solution to other problems. The project has become necessary to develop due to lack of these applications.
 
@@ -18,16 +18,16 @@
 
  There are three actors in the application which are participant, expert and admin. Participant can choose Make a Diet or Nutritional Values tabs in application. Make a Diet section is going to using for making a diet with specifications. Nutritional Values section is for see nutritional values of foods. Another actor is expert. It can change diets. Last actor is admin. Admin have permission that can add or remove experts.
 
-1.  Glossary
+1.3  Glossary
 
 **\
 **
 
-1.  References
+1.4  References
 
  \[1\] Apple vs. Android. 2017. Apple vs. Android-A comparative study 2017. \[ONLINE\] Available at: [*https://android.jlelse.eu/apple-vs-android-a-comparative-study-2017-c5799a0a1683*]. \[Accessed 21 November 2018\]
 
-1.  Overview of the Document
+1.5  Overview of the Document
 
  The second part of the document describes functionalities of the Diet Plan Builder and Calorie Counter. Informal requirements are described and it is a context for technical requirement specification in the Requirement Specification chapter.
 
@@ -35,15 +35,15 @@
 
  Both of the sections describe the functionalities of the same product. However, it is described differently because they are intended for different audiences.
 
-1.  **OVERALLDESCRIPTION**
+2  **OVERALLDESCRIPTION**
 
-    1.  Product Perspective
+    2.1  Product Perspective
 
  Diet Plan Builder and Calorie Counter is an application that has 2 purposes. They are making diet plan and show nutritional values of foods. The project divided into two parts: make a diet mode and nutritional values mode.
 
  Make a diet mode had 2 segments. One of that is choosing category of food and the other one is choosing foods that participant doesn’t want to eat. Nutritional values mode has no segment. It just lists foods and their nutritional values.
 
-1.  **Development Methodology**
+2.1.1  **Development Methodology**
 
 **There are 12 development models;**
 
@@ -71,11 +71,11 @@ Waterfall Model is very simple and easy to handle according to other development
 
 **Figure 1 Structure of Waterfall Model**
 
-1.  User Characteristic
+2.2  User Characteristic
 
 <!-- --
 
-1.  **Participants**
+2.1.1  **Participants**
 
     1.  Participant must read and understand Turkish language due to simulation language is Turkish.
 
@@ -85,13 +85,13 @@ Waterfall Model is very simple and easy to handle according to other development
 
 1.  
 
-2.  **Admin**
+2.1.2  **Admin**
 
     1.  Admin must read and understand Turkish language due to simulation language is Turkish.
 
     2.  Admin must know how to use a computer.
 
-3.  **Expert**
+2.1.3  **Expert**
 
  2.2.3.1. Expert must be a dietician.
 
@@ -99,29 +99,29 @@ Waterfall Model is very simple and easy to handle according to other development
 
  2.3.3.3. Expert must to know how to use mobile phone with touch screen.
 
-1.  **REQUIREMENTSSPECIFICATION**
+3.  **REQUIREMENTSSPECIFICATION**
 
-    1.  External Interface Requirements
+    3.1  External Interface Requirements
 
 <!-- --
 
-1.  ***User Interfaces***
+3.1.1  ***User Interfaces***
 
  The user interface will be worked on Android.
 
-1.  ***Hardware Interfaces***
+3.1.2  ***Hardware Interfaces***
 
  The application needs a mobile phone that has touch screen.
 
-1.  ***Software Interfaces***
+3.1.3  ***Software Interfaces***
 
  The application needs Android Studio and MySQL software.
 
-1.  ***Communications Interfaces***
+3.1.4  ***Communications Interfaces***
 
  There are no external communications interface requirements.
 
-1.  Functional Requirements
+3.2  Functional Requirements
 
  **3.2.1. Profile Management Use Case**
 
@@ -137,7 +137,7 @@ Waterfall Model is very simple and easy to handle according to other development
 
 **Figure 2 Profile Management Use Case**
 
-***BriefDescription:***
+***Brief Description:***
 
 In Profile Management diagram explains the basic operations which is related to entering system of user, guest and expert. User, Guest and Expert are able to use the following function: Log Off, Choose Language and Sign Up. Except those, User able to also use User Login function, Guest able to also use Guest Login function and Expert able to also use Expert Login function.When User, Guest or Expert choose to choose language, they can use different languages.
 
@@ -219,7 +219,7 @@ Figure shows Expert login menu use case diagram. After User and Guest has approv
 
 4.  Expert can use check and log off.
 
-    1.  Performance Requirement
+    3.3  Performance Requirement
 
 Program should run smoothly and stable in the device, the minimum system requirements are as following;
 
