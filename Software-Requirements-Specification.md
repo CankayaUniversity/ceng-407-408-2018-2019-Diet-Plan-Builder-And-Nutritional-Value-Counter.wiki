@@ -20,13 +20,8 @@
 
 1.  []{#_Toc534631063 .anchor}Glossary
 
-  > **Term**       > **Definition**
-  ---------------- -----------------------------------------------------------------------------------------------------------------------------------------
-  > Participant    > The user who interacts with the application. Generally persons that want to know nutritional values of foods and want to eat healthy.
-  > Admin          > Person that decide about experts.
-  > Expert         > Persons that check diet plans. Generally dieticians.
-  > Stakeholders   > Any person who has contribution in the project.
-  > Android        > Operating system that generally used for mobile phones.\[1\]
+**\
+**
 
 1.  []{#_Toc534631064 .anchor}References
 
@@ -73,8 +68,6 @@ Waterfall Model is very simple and easy to handle according to other development
 **3**. Saves substantially amount of time
 
 **4**. Permits easy testing and analysis
-
-![waterfall-model.jpg]
 
 **Figure 1 Structure of Waterfall Model**
 
@@ -142,8 +135,6 @@ Waterfall Model is very simple and easy to handle according to other development
 
 ***Diagram:***
 
-![]
-
 **Figure 2 Profile Management Use Case**
 
 ***BriefDescription:***
@@ -180,8 +171,6 @@ In Profile Management diagram explains the basic operations which is related to 
 
 ***Diagram:***
 
-![][1]
-
 **Figure 3 User And Guest Login Menu Use Case**
 
 ***BriefDescription:***
@@ -213,8 +202,6 @@ Figure shows User and Guest login menu use case diagram. When User and Guess ent
 -   Check
 
 ***Diagram:***
-
-![][2]
 
 **Figure 4 Expert Login Use Case**
 
@@ -271,7 +258,3 @@ Program will already process a huge dataset in seconds. There is an overloading 
 Program provides an expert approval system to confirm the created diet plan. It saves users from the health problems that can be emerging from using an incompatible diet plan.
 
   [*https://android.jlelse.eu/apple-vs-android-a-comparative-study-2017-c5799a0a1683*]: https://android.jlelse.eu/apple-vs-android-a-comparative-study-2017-c5799a0a1683
-  [waterfall-model.jpg]: media/image1.jpeg{width="5.885416666666667in" height="3.3958333333333335in"}
-  []: media/image2.jpeg{width="6.291666666666667in" height="4.708333333333333in"}
-  [1]: media/image3.jpeg{width="4.354166666666667in" height="3.2083333333333335in"}
-  [2]: media/image4.jpeg{width="3.75in" height="4.302083333333333in"}
