@@ -5,7 +5,7 @@ Figure 1 Structure of Waterfall
 Figure 2 Class Diagram
 Figure 3 Project Component of Diet Plan Builder 
 
-# 1.	INTRODUCTION
+## 1.	INTRODUCTION
 
 **1.1	Purpose**
 
@@ -73,7 +73,7 @@ Section 3 is Use Case Realization. In this section, a block diagram of the syste
 
 We are a group of senior students in computer engineering department. As a group, we are interested in android applications. We aimed to combine the fields of education and android technologies in this project. We have chosen Android Studio and for scripting we choose Java because they fit perfectly. We choose android environment which is most popular operating system for smartphones.
 
-# 2.	ARCHITECTURE DESIGN
+## 2.	ARCHITECTURE DESIGN
 
 **2.1. Program Design Approach**
 
@@ -150,7 +150,7 @@ Precondition: User and guest must be logged in.
 
 
 
-# 3.	USE CASE REALIZATIONS
+## 3.	USE CASE REALIZATIONS
 
 Diet Plan Builder and Nutritional Value Counter
  
