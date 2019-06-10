@@ -87,7 +87,7 @@ Waterfall Model is very simple and easy to handle according to other development
 
 **2.2  User Characteristic**
 
-<!-- --
+
 
 **2.1.1 Participants**
 
@@ -95,7 +95,7 @@ Waterfall Model is very simple and easy to handle according to other development
 
     2.  Participant must know how to use mobile phone with touch screen.
 
-<!-- --
+
 
 1.  
 
@@ -117,7 +117,7 @@ Waterfall Model is very simple and easy to handle according to other development
 
     3.1  External Interface Requirements
 
-<!-- --
+
 
 ***3.1.1 User Interfaces***
 
