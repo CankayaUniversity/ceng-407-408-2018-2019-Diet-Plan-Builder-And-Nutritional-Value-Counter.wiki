@@ -1,8 +1,11 @@
 # Software Design Document
 
-List of Figures
+## List of Figures
+
 Figure 1 Structure of Waterfall
+
 Figure 2 Class Diagram
+
 Figure 3 Project Component of Diet Plan Builder 
 
 ## 1.	INTRODUCTION
