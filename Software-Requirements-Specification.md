@@ -1,10 +1,10 @@
 # Software Requirements Specification
 
-**List of Figures**
+## List of Figures
 
  Figure 1 Structure of Waterfall
 
-**1. INTRODUCTION**
+## 1. INTRODUCTION
 
 **1.1  Purpose**
 
@@ -35,7 +35,7 @@
 
  Both of the sections describe the functionalities of the same product. However, it is described differently because they are intended for different audiences.
 
-**2. OVERALLDESCRIPTION**
+## 2. OVERALLDESCRIPTION
 
 **2.1  Product Perspective**
 
@@ -113,7 +113,7 @@ Waterfall Model is very simple and easy to handle according to other development
 
  2.3.3.3. Expert must to know how to use mobile phone with touch screen.
 
-**3. REQUIREMENTS SPECIFICATION**
+## 3. REQUIREMENTS SPECIFICATION
 
 3.1  External Interface Requirements
 
