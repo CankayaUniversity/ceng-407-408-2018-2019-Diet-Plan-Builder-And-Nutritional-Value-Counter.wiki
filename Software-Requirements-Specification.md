@@ -4,9 +4,9 @@
 
  Figure 1 Structure of Waterfall
 
-**1.1 INTRODUCTION**
+**1 INTRODUCTION**
 
-**1.  Purpose**
+**1.1  Purpose**
 
  The purpose of this document is describing the application which is called Diet Plan Builder and Calorie Counter. Purpose of this application is to make a diet program with calculating calories of foods for people that wants to eat healthy. This document includes detailed information about requirements of the project. It reflects the identified constraints and proposed software functionalities. Moreover, the SRS document explains how participants interact with the application. This document explains how concerns of the stakeholders are met.
 
