@@ -35,7 +35,7 @@
 
  Both of the sections describe the functionalities of the same product. However, it is described differently because they are intended for different audiences.
 
-**2 OVERALLDESCRIPTION**
+**2. OVERALLDESCRIPTION**
 
 **2.1  Product Perspective**
 
