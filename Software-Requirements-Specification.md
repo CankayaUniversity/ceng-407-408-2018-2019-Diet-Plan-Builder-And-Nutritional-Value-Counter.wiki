@@ -47,17 +47,29 @@
 
 **There are 12 development models;**
 
-Waterfall Model Extreme Programming Methodology
+Waterfall Model
 
-Prototype Methodology Feature Driven Development
+Extreme Programming Methodology
 
-Agile Software Development Methodology Joint Application Development Methodology
+Prototype Methodology 
 
-Rapid Application Development Lean Development Methodology
+Feature Driven Development
 
-Dynamic System Development Model Methodology Rational Unified Process Methodology
+Agile Software Development Methodology 
 
-Spiral Model Scrum Development Methodology
+Joint Application Development Methodology
+
+Rapid Application Development 
+
+Lean Development Methodology
+
+Dynamic System Development Model Methodology 
+
+Rational Unified Process Methodology
+
+Spiral Model 
+
+Scrum Development Methodology
 
 Waterfall Model is very simple and easy to handle according to other development models, that’s why we planning to use Waterfall Model. Waterfall model based on doing the processes into a linear flow with a specified sequence. Also have very important advantages;
 
@@ -99,7 +111,7 @@ Waterfall Model is very simple and easy to handle according to other development
 
  2.3.3.3. Expert must to know how to use mobile phone with touch screen.
 
-3.  **REQUIREMENTSSPECIFICATION**
+3.  **REQUIREMENTS SPECIFICATION**
 
     3.1  External Interface Requirements
 
