@@ -173,7 +173,7 @@ GUI design is responsible for interaction between the users and the system. Ther
 
 Database design section is to store datasets for our application. 
 
-# 4.	References
+## 4.	References
 
 [1] Apple vs. Android. 2017. Apple vs. Android-A comparative study 2017. [ONLINE] Available at: https://android.jlelse.eu/apple-vs-android-a-comparative-study-2017-c5799a0a1683. [Accessed 21 November 2018]
 
@@ -181,7 +181,7 @@ Database design section is to store datasets for our application.
 
 [3] Java (programming language). [ONLINE] Available at: http://www.wikizeroo.net/index.php?q=aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvSmF2YV8ocHJvZ3JhbW1pbmdfbGFuZ3VhZ2Up. [Accessed 13 December 2018]
 
-# 5.	HELP SYSTEM DESIGN
+## 5.	HELP SYSTEM DESIGN
 
 **5.1	The Start Menu**
 
@@ -223,7 +223,7 @@ Database design section is to store datasets for our application.
 1)	Select Company Info button from Start Menu 
 
 
-# 6.	Test Plan
+## 6.	Test Plan
 
 **6.1.	Introduction**
 6.1.1.	Version Control
@@ -500,7 +500,7 @@ Setup	-
 Cleanup	Create another diet list.
 
 
-**7.	Test Results**
+## 7.	Test Results
 
 7.1.	Individual test results
 
