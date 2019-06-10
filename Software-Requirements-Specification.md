@@ -81,7 +81,9 @@ Waterfall Model is very simple and easy to handle according to other development
 
 **4**. Permits easy testing and analysis
 
-![Figure 1 Structure of Waterfall Model](https://user-images.githubusercontent.com/33529527/59230420-1bffd200-8be6-11e9-9712-1138cda45389.jpg)
+![](https://user-images.githubusercontent.com/33529527/59230420-1bffd200-8be6-11e9-9712-1138cda45389.jpg)
+
+***Figure 1 Structure of Waterfall Model***
 
 **2.2  User Characteristic**
 
