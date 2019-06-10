@@ -262,7 +262,7 @@ This part includes test cases and test plan of User login and expert login. Logi
 
 6.2.3.	Sign up
 
-This part includes test cases and test plan of User Sign up. In this section, user shall fill usernae, password and e-mail.
+This part includes test cases and test plan of User Sign up. In this section, user shall fill username, password and e-mail.
 
 **6.3.	Exit Criteria**
 
