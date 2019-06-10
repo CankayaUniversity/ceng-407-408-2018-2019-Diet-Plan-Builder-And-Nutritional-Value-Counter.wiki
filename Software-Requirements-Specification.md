@@ -187,6 +187,8 @@ In Profile Management diagram explains the basic operations which is related to 
 
 ***Diagram:***
 
+![](https://user-images.githubusercontent.com/33529527/59230877-9e3cc600-8be7-11e9-901e-3e87cf2a9f0a.png)
+
 **Figure 3 User And Guest Login Menu Use Case**
 
 ***Brief Description:***
@@ -218,6 +220,8 @@ Figure shows User and Guest login menu use case diagram. When User and Guess ent
 -   Check
 
 ***Diagram:***
+
+![](https://user-images.githubusercontent.com/33529527/59230890-a4cb3d80-8be7-11e9-8edf-55086723dff7.png)
 
 **Figure 4 Expert Login Use Case**
 
