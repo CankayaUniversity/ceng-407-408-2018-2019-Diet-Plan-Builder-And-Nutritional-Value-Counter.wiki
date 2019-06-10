@@ -1,4 +1,4 @@
-**Software Requirements Specification**
+# Software Requirements Specification
 
 **List of Figures**
 
