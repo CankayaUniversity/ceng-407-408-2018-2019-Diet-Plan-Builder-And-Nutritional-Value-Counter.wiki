@@ -1,6 +1,6 @@
 **Software Requirements Specification**
 
-> **List of Figures**
+**List of Figures**
 >
 > Figure 1 Structure of Waterfall
 
