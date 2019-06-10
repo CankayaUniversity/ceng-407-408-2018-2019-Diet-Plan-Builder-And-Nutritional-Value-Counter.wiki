@@ -1,4 +1,4 @@
-Software Design Document
+# Software Design Document
 
 List of Figures
 Figure 1 Structure of Waterfall
@@ -86,7 +86,7 @@ Rapid Application Development                                                   
 Dynamic System Development Model Methodology                        Rational Unified Process Methodology
 Spiral Model                                                                                       Scrum Development Methodology
 
-	Waterfall Model is very simple and easy to handle according to other development models, that’s why we planning to use Waterfall Model. Waterfall model based on doing the processes into a linear flow with a specified sequence. Also have very important advantages;
+Waterfall Model is very simple and easy to handle according to other development models, that’s why we planning to use Waterfall Model. Waterfall model based on doing the processes into a linear flow with a specified sequence. Also have very important advantages;
 
 1. Easy to understand and functional
     2. Simple enough to handle
@@ -159,7 +159,7 @@ Figure 3 Project Component of Diet Plan Builder
 
 **3.1	Brief Description of Figure 3**
 
-        Components of the Diet Plan Builder Project are shown in the Figure 3. All designed systems of the simulation are displayed in the block diagram in the figure. There are three main components of the system which have their own sub-systems.
+Components of the Diet Plan Builder Project are shown in the Figure 3. All designed systems of the simulation are displayed in the block diagram in the figure. There are three main components of the system which have their own sub-systems.
 
 **3.1.1 Sound Design**
 
@@ -548,7 +548,8 @@ Total	11	11	10
 
 This section includes the test results of the project “Diet Plan Builder And Nutritional Value Counter”. The test cases are implemented and 91% of the test cases are completed successfully. Software development activities are completed within the anticipated cost. Current stage of the project is available to use. 
 
-**8.	Conclusion**
+## 8.	Conclusion
+
 This document includes wide information about our project that titled as “Diet Plan Builder and Nutritional Value Counter”. We plan to use Android with version above 5. Also, we plan to use Android Studio.
 
 To develop project, first of all, we have made a lot of research about Android Technology, its usage area and similar projects. We have analyzed the similar projects, and tried to understand what features have made them effective. We have gained a lot of information about Android Technology and how to develop a project that includes Android Technology products. After research part, we have received requirements from a representative of General Staff. Upon these requirements, a SRS document is prepared. After requirements are specified, design of the developing product are prepared and this design is explained in a SDD document. During this period, we have chosen our development methodology, designed the architecture of the product and to present the product to the customer, we have developed a basic prototype of the project.
