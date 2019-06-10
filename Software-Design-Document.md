@@ -264,7 +264,7 @@ This part includes test cases and test plan of User login and expert login. Logi
 
 This part includes test cases and test plan of User Sign up. In this section, user shall fill usernae, password and e-mail.
 
-**6.3.	Exit Criteria **
+**6.3.	Exit Criteria**
 
 •	100% of the test cases are executed 
 •	91% of the test cases passed 
@@ -551,5 +551,5 @@ This section includes the test results of the project “Diet Plan Builder And N
 **8.	Conclusion**
 This document includes wide information about our project that titled as “Diet Plan Builder and Nutritional Value Counter”. We plan to use Android with version above 5. Also, we plan to use Android Studio.
 
-	To develop project, first of all, we have made a lot of research about Android Technology, its usage area and similar projects. We have analyzed the similar projects, and tried to understand what features have made them effective. We have gained a lot of information about Android Technology and how to develop a project that includes Android Technology products. After research part, we have received requirements from a representative of General Staff. Upon these requirements, a SRS document is prepared. After requirements are specified, design of the developing product are prepared and this design is explained in a SDD document. During this period, we have chosen our development methodology, designed the architecture of the product and to present the product to the customer, we have developed a basic prototype of the project.
+To develop project, first of all, we have made a lot of research about Android Technology, its usage area and similar projects. We have analyzed the similar projects, and tried to understand what features have made them effective. We have gained a lot of information about Android Technology and how to develop a project that includes Android Technology products. After research part, we have received requirements from a representative of General Staff. Upon these requirements, a SRS document is prepared. After requirements are specified, design of the developing product are prepared and this design is explained in a SDD document. During this period, we have chosen our development methodology, designed the architecture of the product and to present the product to the customer, we have developed a basic prototype of the project.
 
